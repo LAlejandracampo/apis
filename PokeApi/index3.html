@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokédex Cyber-Deck</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+  <div class="deck-wrapper">
+    <!-- Marco de la consola -->
+    <div class="cyber-deck">
+      
+      <!-- Lado Izquierdo: Pantalla de Visualización -->
+      <section class="deck-screen-section">
+        <div class="deck-header">
+          <div class="camera-lens"></div>
+          <div class="status-lights">
+            <span class="led red"></span>
+            <span class="led yellow"></span>
+            <span class="led green"></span>
+          </div>
+        </div>
+
+        <div class="main-screen">
+          <div id="pokeVisualContenedor" class="screen-viewport">
+            <p class="idle-text">ESCANER LISTO // ESPERANDO OBJETIVO...</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lado Derecho: Controles e Información -->
+      <section class="deck-controls-section">
+        <div class="search-bar">
+          <input type="text" id="pokemonInput" placeholder="BUSCAR POKÉMON (EJ: MEWTWO)...">
+          <button id="btnBuscar">SCAN</button>
+        </div>
+
+        <div id="pokedexDisplay" class="info-card">
+          <p class="placeholder-text">Ingresa un nombre o número para cargar la ficha biológica.</p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="poke.js"></script>
+</body>
+</html>

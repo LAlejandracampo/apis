@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIATA GeoWeather | Monitor Climático</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+  <div class="dashboard-container">
+    
+    <aside class="panel-clima">
+      <div class="brand">
+        <span class="dot-live"></span>
+        <h1>SIATA GeoWeather</h1>
+      </div>
+
+      <div class="search-box">
+        <input type="text" id="ciudadInput" placeholder="Buscar municipio (ej: Medellín)...">
+        <button id="btnBuscar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+      </div>
+
+      <div class="select-wrapper">
+        <select id="selectAntioquia">
+          <option value="" disabled selected>Municipios de Antioquia...</option>
+          <option value="Medellin, CO">Medellín</option>
+          <option value="Rionegro, CO">Rionegro</option>
+          <option value="Envigado, CO">Envigado</option>
+          <option value="Itagui, CO">Itagüí</option>
+          <option value="Bello, CO">Bello</option>
+          <option value="Sabaneta, CO">Sabaneta</option>
+          <option value="Apartado, CO">Apartadó</option>
+          <option value="Caucasia, CO">Caucasia</option>
+          <option value="Puerto Berrio, CO">Puerto Berrío</option>
+          <option value="Santa Fe de Antioquia, CO">Santa Fe de Antioquia</option>
+        </select>
+      </div>
+
+      <div id="resultadoClima" class="widget-resultado">
+        <p class="placeholder-text">Cargando reporte meteorológico...</p>
+      </div>
+    </aside>
+
+    <main class="panel-mapa">
+      <div id="map"></div>
+    </main>
+
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="weather.js"></script>
+</body>
+</html>
